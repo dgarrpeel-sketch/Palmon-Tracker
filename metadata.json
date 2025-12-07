@@ -1,0 +1,8 @@
+{
+  "name": "PalTracker",
+  "description": "The ultimate companion app for Palmon Survival. Track your team, manage your Palmonac, organize items, and get AI-powered strategy advice.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
